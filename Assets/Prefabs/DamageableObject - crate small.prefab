@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 8986866767904807125}
   - component: {fileID: 179033766621866953}
   - component: {fileID: 6639204997995914916}
+  - component: {fileID: 4102897119404387120}
   m_Layer: 0
   m_Name: DamageableObject - crate small
   m_TagString: Untagged
@@ -26,7 +27,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1482470238176646667}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 1.32366, y: 0.19626, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -94,9 +95,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DamageableObject
   maxHealth: 100
   hitEffect: {fileID: 0}
+  perlinShaker: {fileID: 4102897119404387120}
   isDestroyAfterDeath: 1
   destroyDelay: 0.1
   isViewDebug: 0
+--- !u!114 &4102897119404387120
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1482470238176646667}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87c77a277d6c14c4f83558f0c65b5ab3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PerlinShaker
+  shakeDuration: 0.5
+  shakeIntensity: 0.2
+  frequency: 25
 --- !u!1 &7667237493543261382
 GameObject:
   m_ObjectHideFlags: 0

@@ -25,6 +25,7 @@ public class PerlinShaker : MonoBehaviour
     private IEnumerator ShakeCoroutine()
     {
         float elapsed = 0f;
+        originalPosition = transform.localPosition;
 
         while (elapsed < shakeDuration)
         {
