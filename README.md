@@ -43,7 +43,7 @@ Assets/Scenes/
 - Настройка 2D освещения для разных слоев
 - Colliders и триггеры для взаимодействия
 
-![Пример]
+[Пример]
 <img width="1726" height="1038" alt="image" src="https://github.com/user-attachments/assets/9ba4f47c-99e2-4088-a9a6-2ed89f5e863a" />
 
 
@@ -57,7 +57,7 @@ Assets/Scenes/
 - Плавное слежение камеры за игроком с ограничениями
 - Настройка границ камеры 
 
-![Пример ]
+[Пример]
 <img width="1725" height="1025" alt="image" src="https://github.com/user-attachments/assets/81ad484b-7a59-4e92-b1f0-62b1141b42a9" />
 
 
@@ -71,7 +71,7 @@ Assets/Scenes/
 - Система триггеров для сбора
 - Сохранение количества предметов
 
-![Пример]
+[Пример]
 <img width="1725" height="1032" alt="image" src="https://github.com/user-attachments/assets/b7efbfbf-5bca-4f6c-b60c-e1b268b84eb9" />
 
 
@@ -91,8 +91,13 @@ Assets/Scenes/
 - Чистота кода и разделение ответственности
 - Те же 4 состояния, но с лучшей структурой
 
-![Пример]
+[Пример]
 <img width="1726" height="1026" alt="image" src="https://github.com/user-attachments/assets/a4f0909f-a47c-4db1-8d9d-a95defebe9ad" />
+
+### 🎲 Итоговый пример
+![Запись экрана 2026-01-19 в 09 22 49 (1)](https://github.com/user-attachments/assets/16500562-c99a-44fb-8293-851f76630e6e)
+[Видео туториал (YouTube]([//](https://www.youtube.com/@Vladimir_Fps))
+[Видео туториал (Vk Video]([//](https://www.youtube.com/@Vladimir_Fps)](https://vk.com/fps_fireplanetstudio))
 
 
 ## 🛠 Технологии и инструменты
