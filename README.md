@@ -1,5 +1,3 @@
-<img width="1727" height="1066" alt="image" src="https://github.com/user-attachments/assets/6fce998a-0660-4169-8e79-41d3d5ebc642" /># Unity---2DTopDownPlatformerTutorial
-
 # Unity 2D Top-Down Platformer & Shooter Tutorial
 
 [![Unity Version](https://img.shields.io/badge/Unity-2021.3+-blue.svg)](https://unity.com)
