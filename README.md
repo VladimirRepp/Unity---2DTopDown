@@ -99,7 +99,7 @@ Assets/Scenes/
 
 **Видео туториал - процесс создания:**
 - [Видео туториал (YouTube)](https://www.youtube.com/@Vladimir_Fps) 
-- [Видео туториал (Vk Video)](https://vk.com/fps_fireplanetstudio))
+- [Видео туториал (Vk Video)](https://vk.com/fps_fireplanetstudio)
 
 
 ## 🛠 Технологии и инструменты
