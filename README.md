@@ -98,8 +98,8 @@ Assets/Scenes/
 ![Запись экрана 2026-01-19 в 09 22 49 (1)](https://github.com/user-attachments/assets/16500562-c99a-44fb-8293-851f76630e6e)
 
 **Видео туториал - процесс создания:**
-- [Видео туториал (YouTube]([//](https://www.youtube.com/@Vladimir_Fps)) 
-- [Видео туториал (Vk Video]([//](https://www.youtube.com/@Vladimir_Fps)](https://vk.com/fps_fireplanetstudio))
+- [Видео туториал (YouTube)([//](https://www.youtube.com/@Vladimir_Fps)) 
+- [Видео туториал (Vk Video)([//](https://www.youtube.com/@Vladimir_Fps)](https://vk.com/fps_fireplanetstudio))
 
 
 ## 🛠 Технологии и инструменты
