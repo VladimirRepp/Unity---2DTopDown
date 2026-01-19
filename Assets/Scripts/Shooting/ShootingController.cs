@@ -78,6 +78,10 @@ public class ShootingController : MonoBehaviour
 
     private void Shoot()
     {
+        // todo: при прицеливаннии учитывать разброс
+        // todo: учитывать правильную колизию со стенами и тригеррами при стрельбе
+        // Сейчас пули могут неверно работать с тригерамми (зоной атаки игрока врагом) и стенами 
+
         if (firePoint == null)
         {
             Debug.LogError("FirePoint не назначен!");
