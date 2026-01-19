@@ -30,7 +30,7 @@ Assets/Scenes/
 - Настройка переходов между анимациями
 - Использование Animator для настройки состояний анимации
 
-![Пример]
+[Пример]
 <img width="1727" height="1066" alt="image" src="https://github.com/user-attachments/assets/4d7b3b13-c142-4409-bce5-eaf465998a4a" />
 
 ### 🏰 Сцена 2: Дизайн уровня и работа со слоями
