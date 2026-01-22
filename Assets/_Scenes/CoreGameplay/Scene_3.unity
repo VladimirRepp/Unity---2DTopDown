@@ -119,6 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!19719996 &56138437 stripped
+TilemapCollider2D:
+  m_CorrespondingSourceObject: {fileID: 3093999094552948068, guid: abb4d610bae764ed3af2ec4d23b1549d, type: 3}
+  m_PrefabInstance: {fileID: 1156973130}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &281410916
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -369,9 +374,9 @@ MonoBehaviour:
   smoothSpeed: 0.125
   offset: {x: 0, y: 2}
   minY: -5
-  maxY: 10
-  minX: -10
-  maxX: 10
+  maxY: 20
+  minX: -15
+  maxX: 15
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -1063,6 +1068,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: abb4d610bae764ed3af2ec4d23b1549d, type: 3}
+--- !u!19719996 &1218964352 stripped
+TilemapCollider2D:
+  m_CorrespondingSourceObject: {fileID: 76494952070785875, guid: abb4d610bae764ed3af2ec4d23b1549d, type: 3}
+  m_PrefabInstance: {fileID: 1156973130}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1359099588
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1188,11 +1198,11 @@ PrefabInstance:
     - target: {fileID: 4399669690302196987, guid: aee49acf1b0c7437b87f9ff8d3cf8acd, type: 3}
       propertyPath: 'floorColliders.Array.data[0]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 56138437}
     - target: {fileID: 4399669690302196987, guid: aee49acf1b0c7437b87f9ff8d3cf8acd, type: 3}
       propertyPath: 'floorColliders.Array.data[1]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1218964352}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
